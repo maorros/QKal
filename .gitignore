@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Heavy install files (hosted externally)
+*.exe
+*.dmg
+
+# Source image files (cropped versions in public/assets/)
+QKal logo.png
+QKal name.png
+QKal logo crop.png
+QKal name crop.png
+QKal_Claude_Code_Landing_Page_Prompt.md
