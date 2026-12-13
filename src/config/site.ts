@@ -94,7 +94,7 @@ const siteConfig: SiteConfig = {
       {
         title: "הפעילו את התוכנה",
         description:
-          "לחצו פעמיים על הקובץ. ייתכן שתופיע הודעת אבטחה של Windows — זה קורה כי התוכנה עדיין לא חתומה דיגיטלית. זה מצב רגיל עבור תוכנות עצמאיות חדשות.",
+          'לחצו פעמיים על הקובץ. ייתכן שתופיע הודעת אבטחה של Windows SmartScreen — זה קורה כי התוכנה עדיין לא חתומה דיגיטלית, וזה מצב רגיל עבור תוכנות עצמאיות חדשות. לחצו על "מידע נוסף" ואז על "הפעל בכל זאת".',
         screenshot: "", // e.g. "/assets/win-security.png"
         officialGuideUrl:
           "https://support.microsoft.com/he-il/windows/open-a-file-blocked-by-windows-smartscreen-filter",
@@ -102,7 +102,7 @@ const siteConfig: SiteConfig = {
       {
         title: "מוכנים להתחיל",
         description:
-          "התוכנה נפתחת מיד, אין צורך בהתקנה. אפשר ללחוץ על כפתור ה-? בתוך התוכנה לסרטון הדרכה.",
+          "עקבו אחרי שלבי ההתקנה. בסיום, פתחו את QKal. אפשר ללחוץ על כפתור ה-? בתוך התוכנה לסרטון הדרכה.",
         screenshot: "",
       },
     ],
