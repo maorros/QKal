@@ -128,7 +128,7 @@ const siteConfig: SiteConfig = {
     ],
   },
 
-  email: "", // e.g. "feedback@qkal.app"
+  email: "maorros@gmail.com",
   bitPaymentLink: "", // e.g. "https://bit.ly/qkal-support"
   qrImage: "", // e.g. "/assets/qr.png"
 
