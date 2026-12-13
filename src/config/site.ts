@@ -65,8 +65,8 @@ const siteConfig: SiteConfig = {
   },
 
   // Assets — add your files to public/assets/ and update paths here
-  logo: "/assets/name.png", // the QKal wordmark/name image
-  icon: "/assets/logo.png", // the Q play-button app icon
+  logo: `${import.meta.env.BASE_URL}assets/name.png`, // the QKal wordmark/name image
+  icon: `${import.meta.env.BASE_URL}assets/logo.png`, // the Q play-button app icon
   screenshot: "", // e.g. "/assets/screenshot.png"
   demoVideoUrl: "https://youtu.be/dbWW3AQndSw",
 
