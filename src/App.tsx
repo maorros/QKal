@@ -1,7 +1,6 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import DemoVideo from "./components/DemoVideo";
-import HowItWorks from "./components/HowItWorks";
 import Features from "./components/Features";
 import UseCaseExample from "./components/UseCaseExample";
 import Download from "./components/Download";
@@ -21,7 +20,6 @@ export default function App() {
       <main className="flex-1">
         <Hero />
         <DemoVideo />
-        <HowItWorks />
         <Features />
         <UseCaseExample />
         <Download />
