@@ -3,16 +3,6 @@ export default function UseCaseExample() {
 
   return (
     <section className="py-12 sm:py-16 px-4 sm:px-6 max-w-4xl mx-auto text-center">
-      <h2 className="text-2xl sm:text-3xl font-bold text-brand-deep mb-4">
-        השחקנים קובעים את הקצב. אתם שולטים בסאונד.
-      </h2>
-
-      <p className="text-gray-600 max-w-2xl mx-auto mb-8 leading-relaxed">
-        כשדמות מוקלטת מדברת עם שחקן חי, ההקלטה יכולה להיעצר בדיוק בנקודות
-        שסימנתם. השחקן עונה בקצב שלו, וכשמגיע הרגע — לחיצה אחת ממשיכה את
-        הדיאלוג.
-      </p>
-
       {/* Flow visualization — RTL aware (arrows point left) */}
       <div
         className="flex flex-wrap items-center justify-center gap-2 sm:gap-3"
