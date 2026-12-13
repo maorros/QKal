@@ -51,16 +51,6 @@ function StepCard({ step, index }: { step: FirstRunStep; index: number }) {
           </>
         )}
 
-        {step.officialGuideUrl && (
-          <a
-            href={step.officialGuideUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs text-brand-turquoise hover:text-brand-turquoise-light no-underline"
-          >
-            מידע נוסף באתר הרשמי ←
-          </a>
-        )}
       </div>
     </div>
   );

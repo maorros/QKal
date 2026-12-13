@@ -89,7 +89,7 @@ const siteConfig: SiteConfig = {
     windows: [
       {
         title: "הורידו את הקובץ",
-        description: 'לחצו על כפתור ההורדה. תקבלו קובץ בשם QKal.exe.',
+        description: 'לחצו על כפתור ההורדה. מכיוון שהקובץ גדול, Google Drive יציג הודעה שלא ניתן לבדוק אותו לווירוסים — לחצו על "Download anyway". תקבלו קובץ בשם QKal Setup 1.2.1.exe.',
       },
       {
         title: "הפעילו את התוכנה",
@@ -109,7 +109,7 @@ const siteConfig: SiteConfig = {
     mac: [
       {
         title: "הורידו את הקובץ",
-        description: "לחצו על כפתור ההורדה. תקבלו קובץ DMG.",
+        description: 'לחצו על כפתור ההורדה. מכיוון שהקובץ גדול, Google Drive יציג הודעה שלא ניתן לבדוק אותו לווירוסים — לחצו על "Download anyway". תקבלו קובץ DMG.',
       },
       {
         title: "התקינו את התוכנה",
