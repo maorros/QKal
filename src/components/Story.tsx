@@ -8,14 +8,13 @@ export default function Story() {
       </h2>
 
       <blockquote className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-100 text-gray-600 leading-relaxed text-base sm:text-lg">
-        {config.story}
+        <p>{config.story}</p>
+        {config.authorName && (
+          <p className="text-sm text-gray-400 mt-4">
+            — {config.authorName}
+          </p>
+        )}
       </blockquote>
-
-      {config.authorName && (
-        <p className="text-center text-sm text-gray-400 mt-4">
-          — {config.authorName}
-        </p>
-      )}
     </section>
   );
 }
