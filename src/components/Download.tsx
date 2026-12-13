@@ -59,7 +59,7 @@ export default function Download() {
         <DownloadCard
           os="Windows"
           info={config.downloads.windows}
-          description="קובץ EXE נייד; אינו דורש התקנה."
+          description="קובץ EXE להתקנה."
           primary
         />
         <DownloadCard

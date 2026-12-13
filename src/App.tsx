@@ -2,7 +2,7 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import DemoVideo from "./components/DemoVideo";
 import Features from "./components/Features";
-import UseCaseExample from "./components/UseCaseExample";
+
 import Download from "./components/Download";
 import FirstRunGuide from "./components/FirstRunGuide";
 import Story from "./components/Story";
@@ -21,7 +21,7 @@ export default function App() {
         <Hero />
         <DemoVideo />
         <Features />
-        <UseCaseExample />
+
         <Download />
         <FirstRunGuide />
         <Story />
