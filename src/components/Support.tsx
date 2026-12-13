@@ -47,7 +47,7 @@ export default function Support() {
 
       {!config.qrImage && !config.bitPaymentLink && (
         <p className="text-sm text-gray-400">
-          אמצעי התשלום יתווסף בקרוב.
+          ניתן לשלם מתוך האפליקציה
         </p>
       )}
     </section>
