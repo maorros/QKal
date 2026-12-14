@@ -72,13 +72,13 @@ const siteConfig: SiteConfig = {
 
   downloads: {
     windows: {
-      url: "https://drive.google.com/uc?export=download&id=1igBBpwLazDi6UplVWEQjRjVuGaN2x-Lg",
+      url: "https://github.com/maorros/QKal/releases/download/v1.2.1/QKal.Setup.1.2.1.exe",
       version: "1.2.1",
       size: "130 MB",
       date: "",
     },
     mac: {
-      url: "https://drive.google.com/uc?export=download&id=1R8Mo4yMaS6WHD3UaLLCqRtb_AYgo7zIH",
+      url: "https://github.com/maorros/QKal/releases/download/v1.2.1/QKal-1.2.1-arm64.dmg",
       version: "1.2.1",
       size: "146 MB",
       date: "",
@@ -89,7 +89,7 @@ const siteConfig: SiteConfig = {
     windows: [
       {
         title: "הורידו את הקובץ",
-        description: 'לחצו על כפתור ההורדה. מכיוון שהקובץ גדול, Google Drive יציג הודעה שלא ניתן לבדוק אותו לווירוסים — לחצו על "Download anyway". תקבלו קובץ בשם QKal Setup 1.2.1.exe.',
+        description: "לחצו על כפתור ההורדה. ההורדה תתחיל אוטומטית. תקבלו קובץ בשם QKal Setup 1.2.1.exe.",
       },
       {
         title: "הפעילו את התוכנה",
@@ -109,7 +109,7 @@ const siteConfig: SiteConfig = {
     mac: [
       {
         title: "הורידו את הקובץ",
-        description: 'לחצו על כפתור ההורדה. מכיוון שהקובץ גדול, Google Drive יציג הודעה שלא ניתן לבדוק אותו לווירוסים — לחצו על "Download anyway". תקבלו קובץ DMG.',
+        description: "לחצו על כפתור ההורדה. ההורדה תתחיל אוטומטית. תקבלו קובץ DMG.",
       },
       {
         title: "התקינו את התוכנה",
