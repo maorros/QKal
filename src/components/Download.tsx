@@ -28,6 +28,7 @@ function DownloadCard({ os, info, description, primary }: CardProps) {
       {available ? (
         <a
           href={info.url}
+          onClick={() => window.gtag?.("event", "download_click", { os })}
           className={`inline-block font-medium px-6 py-2.5 rounded-xl transition-colors no-underline ${
             primary
               ? "bg-brand-turquoise hover:bg-brand-turquoise-light text-white"
