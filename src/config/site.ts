@@ -114,16 +114,17 @@ const siteConfig: SiteConfig = {
       {
         title: "התקינו את התוכנה",
         description:
-          "פתחו את קובץ ה-DMG וגררו את QKal לתיקיית היישומים. בהפעלה הראשונה ייתכן שתופיע הודעת אבטחה של macOS — גם זה מצב רגיל עבור תוכנות עצמאיות.",
-        screenshot: "", // e.g. "/assets/mac-security.png"
-        officialGuideUrl:
-          "https://support.apple.com/he-il/guide/mac-help/mh40616/mac",
+          "פתחו את קובץ ה-DMG וגררו את QKal לתיקיית היישומים.",
+      },
+      {
+        title: "הסירו את חסימת האבטחה",
+        description:
+          'macOS עלול לחסום תוכנות שלא עברו חתימה דיגיטלית. פתחו את Terminal (חפשו "Terminal" ב-Spotlight או בתיקיית Applications > Utilities), והדביקו את הפקודה: xattr -cr /Applications/QKal.app ולחצו Enter. זה פעולה חד-פעמית.',
       },
       {
         title: "מוכנים להתחיל",
         description:
           "פתחו את QKal מתיקיית היישומים. אפשר ללחוץ על כפתור ה-? בתוך התוכנה לסרטון הדרכה.",
-        screenshot: "",
       },
     ],
   },
