@@ -72,14 +72,14 @@ const siteConfig: SiteConfig = {
 
   downloads: {
     windows: {
-      url: "https://github.com/maorros/QKal/releases/download/v1.2.13/QKal.Setup.1.2.13.exe",
-      version: "1.2.13",
+      url: "https://github.com/maorros/QKal/releases/download/v1.2.15/QKal.Setup.1.2.15.exe",
+      version: "1.2.15",
       size: "130 MB",
       date: "",
     },
     mac: {
-      url: "https://github.com/maorros/QKal/releases/download/v1.2.13/QKal-1.2.13-arm64.dmg",
-      version: "1.2.13",
+      url: "https://github.com/maorros/QKal/releases/download/v1.2.15/QKal-1.2.15-arm64.dmg",
+      version: "1.2.15",
       size: "146 MB",
       date: "",
     },
@@ -89,7 +89,7 @@ const siteConfig: SiteConfig = {
     windows: [
       {
         title: "הורידו את הקובץ",
-        description: "לחצו על כפתור ההורדה. ההורדה תתחיל אוטומטית. תקבלו קובץ בשם QKal Setup 1.2.13.exe.",
+        description: "לחצו על כפתור ההורדה. ההורדה תתחיל אוטומטית. תקבלו קובץ בשם QKal Setup 1.2.15.exe.",
       },
       {
         title: "הפעילו את התוכנה",
